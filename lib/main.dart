@@ -12,33 +12,81 @@ class BusinessCardApp extends StatelessWidget {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
       home: Scaffold(
-        body: Column(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            CircleAvatar(
-              backgroundColor: Colors.black,
-              radius: 100,
-              child: CircleAvatar(
-                backgroundImage: AssetImage('assets/images/moaz.jpg'),
-                radius: 98,
+        backgroundColor: Colors.white,
+        body: Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 8),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              CircleAvatar(
+                backgroundColor: Colors.black,
+                radius: 100,
+                child: CircleAvatar(
+                  backgroundImage: AssetImage(
+                    'assets/images/moaz.jpg',
+                  ),
+                  radius: 98,
+                ),
               ),
-            ),
-            Text(
-              'Muaz Osama',
-              style: TextStyle(
-                color: Colors.black,
-                fontSize: 32,
-                fontFamily: 'Pacifico',
+              Text(
+                'Muaz Osama',
+                style: TextStyle(
+                  color: Colors.black,
+                  fontSize: 32,
+                  fontFamily: 'Pacifico',
+                ),
               ),
-            ),
-            Text('Flutter Developer'),
-            Divider(thickness: 2),
-            Container(
-              child: Row(
-                children: [Icon(Icons.phone), SizedBox(width: 15)],
+              Text('Flutter Developer'),
+              Divider(thickness: 2),
+              Container(
+                decoration: BoxDecoration(
+                  color: Colors.grey[350],
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 12,
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(Icons.phone, color: Colors.black),
+                      Spacer(),
+                      Text(
+                        '01553850440',
+                        style: TextStyle(fontSize: 22),
+                      ),
+                      Spacer(flex: 5),
+                    ],
+                  ),
+                ),
               ),
-            ),
-          ],
+              SizedBox(height: 8),
+              Container(
+                decoration: BoxDecoration(
+                  color: Colors.grey[350],
+                  borderRadius: BorderRadius.circular(16),
+                ),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 16,
+                    vertical: 12,
+                  ),
+                  child: Row(
+                    children: [
+                      Icon(Icons.mail, color: Colors.black),
+                      Spacer(),
+                      Text(
+                        'moazosama204@gmail.com',
+                        style: TextStyle(fontSize: 22),
+                      ),
+                      Spacer(flex: 5),
+                    ],
+                  ),
+                ),
+              ),
+            ],
+          ),
         ),
       ),
     );

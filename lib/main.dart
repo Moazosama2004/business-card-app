@@ -36,8 +36,11 @@ class BusinessCardApp extends StatelessWidget {
                   fontFamily: 'Pacifico',
                 ),
               ),
-              Text('Flutter Developer'),
-              Divider(thickness: 2),
+              Text(
+                'Flutter Developer'.toUpperCase(),
+                style: TextStyle(color: Colors.black87),
+              ),
+              Divider(thickness: 2, indent: 60, endIndent: 60),
               Container(
                 decoration: BoxDecoration(
                   color: Colors.grey[350],
@@ -51,17 +54,16 @@ class BusinessCardApp extends StatelessWidget {
                   child: Row(
                     children: [
                       Icon(Icons.phone, color: Colors.black),
-                      Spacer(),
+                      SizedBox(width: 22),
                       Text(
                         '01553850440',
                         style: TextStyle(fontSize: 22),
                       ),
-                      Spacer(flex: 5),
                     ],
                   ),
                 ),
               ),
-              SizedBox(height: 8),
+              SizedBox(height: 16),
               Container(
                 decoration: BoxDecoration(
                   color: Colors.grey[350],
@@ -75,12 +77,11 @@ class BusinessCardApp extends StatelessWidget {
                   child: Row(
                     children: [
                       Icon(Icons.mail, color: Colors.black),
-                      Spacer(),
+                      SizedBox(width: 22),
                       Text(
                         'moazosama204@gmail.com',
                         style: TextStyle(fontSize: 22),
                       ),
-                      Spacer(flex: 5),
                     ],
                   ),
                 ),

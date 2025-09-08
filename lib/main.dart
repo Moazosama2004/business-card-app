@@ -23,27 +23,14 @@ class BusinessCardApp extends StatelessWidget {
                 radius: 98,
               ),
             ),
-            // Container(
-            //   width: 200,
-            //   height: 200,
-            //   decoration: BoxDecoration(
-            //     color: Colors.red,
-            //     borderRadius: BorderRadius.circular(100),
-            //   ),
-            //   child: Container(
-            //     width: 100,
-            //     height: 100,
-            //     decoration: BoxDecoration(
-            //       color: Colors.black,
-            //       borderRadius: BorderRadius.circular(100),
-            //       image: DecorationImage(
-            //         image: AssetImage('assets/images/moaz.jpg'),
-            //         fit: BoxFit.cover,
-            //       ),
-            //     ),
-            //   ),
-            // ),,
-            Text('Muaz Osama'),
+            Text(
+              'Muaz Osama',
+              style: TextStyle(
+                color: Colors.black,
+                fontSize: 32,
+                fontFamily: 'Pacifico',
+              ),
+            ),
             Text('Flutter Developer'),
             Divider(thickness: 2),
             Container(
